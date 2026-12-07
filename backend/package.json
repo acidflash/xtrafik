@@ -7,7 +7,10 @@
     "start": "node server.js"
   },
   "overrides": {
-    "qs": "^6.17.1"
+    "qs": "^6.17.1",
+    "protobufjs-cli": {
+      "glob": "^14.0.6"
+    }
   },
   "dependencies": {
     "csv-parser": "^3.2.0",
