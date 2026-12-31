@@ -9,7 +9,7 @@
   "overrides": {
     "qs": "^6.17.1",
     "protobufjs-cli": {
-      "glob": "^14.0.9"
+      "glob": "^15.0.14"
     }
   },
   "dependencies": {
